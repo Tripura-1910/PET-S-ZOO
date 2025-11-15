@@ -1,0 +1,266 @@
+        :root {
+            --primary-color: #086626ff;
+            --primary-hover: #2ba164ff;
+            --secondary-color: #f9fafb;
+            --text-color: #111827;
+            --text-muted: #6b7280;
+            --border-color: #e5e7eb;
+            --success-color: #10b981;
+            --error-color: #ef4444;
+            --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --input-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: var(--text-color);
+            min-height: 140vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        .payment-container {
+            max-width: 1100px;
+            width: 100%;
+        }
+
+        .payment-card {
+            background-color: #f9fbfaff;
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, var(--primary-color), #011308ff);
+            color: white;
+            padding: 24px 32px;
+            position: relative;
+        }
+
+        .card-header h3 {
+            margin: 0;
+            font-weight: 600;
+            font-size: 1.5rem;
+        }
+
+        .card-header p {
+            margin: 4px 0 0;
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+
+        .card-body {
+            padding: 32px;
+        }
+
+        .form-label {
+            font-weight: 500;
+            color: var(--text-color);
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+
+        .form-control {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-size: 1rem;
+            transition: all 0.2s ease;
+            box-shadow: var(--input-shadow);
+        }
+
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+        }
+
+        .form-control.is-invalid {
+            border-color: var(--error-color);
+            box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+        }
+
+        .invalid-feedback {
+            color: var(--error-color);
+            font-size: 0.8rem;
+            margin-top: 4px;
+        }
+
+        .card-icon {
+            position: absolute;
+            top: 50%;
+            right: 16px;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            font-size: 28px;
+        }
+
+        .card-number-wrapper {
+            position: relative;
+        }
+
+        .card-type {
+            position: absolute;
+            top: 50%;
+            right: 16px;
+            transform: translateY(-50%);
+            font-size: 24px;
+        }
+
+        .btn-pay {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 14px 24px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-pay:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-1px);
+        }
+
+        .btn-pay:active {
+            transform: translateY(0);
+        }
+
+        .amount-display {
+            background-color: var(--secondary-color);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+            border: 1px solid var(--border-color);
+            margin-bottom: 32px;
+        }
+
+        .amount-title {
+            font-size: 1rem;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        .amount-value {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--text-color);
+        }
+
+        .payment-methods {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .payment-method {
+            width: 64px;
+            height: 40px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            background-color: white;
+        }
+
+        .payment-method img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+        }
+
+        .payment-method.active {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+        }
+
+        .form-text {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        .secure-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 24px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .secure-badge i {
+            margin-right: 8px;
+            color: var(--success-color);
+        }
+
+        /* Credit Card Styles */
+
+
+
+
+
+
+
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .card-body {
+                padding: 24px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .card-body {
+                padding: 20px;
+            }
+
+            .row {
+                flex-direction: column-reverse;
+            }
+
+            .card-container {
+                height: 200px;
+                margin-bottom: 24px;
+            }
+
+            .card-number-display {
+                font-size: 1.2rem;
+            }
+
+            .amount-value {
+                font-size: 1.75rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .card-container {
+                height: 180px;
+            }
+
+            .card-number-display {
+                font-size: 1rem;
+            }
+
+            .card-details {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .card-brand {
+                align-self: flex-start;
+            }
+        }

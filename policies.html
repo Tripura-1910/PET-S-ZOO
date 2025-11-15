@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pet's Zoo — Policies</title>
+  <style>
+    :root{
+      --green-900: #055001;
+      --green-700: #2e7d32;
+      --green-600: #256c2c;
+      --bg: linear-gradient(135deg,#d2facdff 0%, #f1fff2 100%);
+      --card-bg: #ffffff;
+      --muted: #6b6b6b;
+      --radius: 12px;
+      --max-width: 1100px;
+      --glass: rgba(255,255,255,0.85);
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding: 40px 20px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .container{
+      width:100%;
+      max-width: var(--max-width);
+      background: var(--glass);
+      border-radius: var(--radius);
+      box-shadow: 0 12px 30px rgba(5,80,1,0.12);
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap: 0;
+    }
+
+    /* left column */
+    .sidebar{
+      background: linear-gradient(180deg, rgba(5,80,1,0.95), rgba(46,125,50,0.95));
+      color: #fff;
+      padding: 28px;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      align-items:flex-start;
+    }
+
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .brand img{
+      width:56px;
+      height:56px;
+      border-radius:10px;
+      background:#fff;
+      padding:8px;
+    }
+    .brand h1{
+      font-size:20px;
+      margin:0;
+      line-height:1;
+    }
+    .brand p{ margin:0; opacity:0.95; font-size:13px; }
+
+    .nav{
+      margin-top:6px;
+      width:100%;
+    }
+
+    .nav a{
+      display:block;
+      color: #dfffe0;
+      text-decoration:none;
+      padding:10px 12px;
+      border-radius:8px;
+      margin-bottom:8px;
+      font-weight:600;
+      opacity:0.95;
+    }
+    .nav a:hover{ background: rgba(255,255,255,0.06); transform:translateX(4px); transition:all .18s; }
+
+    .contact-card{
+      margin-top:auto;
+      background: rgba(255,255,255,0.06);
+      padding:12px;
+      border-radius:8px;
+      width:100%;
+      font-size:14px;
+    }
+
+    /* right column */
+    .content{
+      padding:28px 36px;
+    }
+
+    .content header{
+      display:flex;
+      align-items:flex-start;
+      gap:16px;
+      margin-bottom:18px;
+    }
+    .content h2{
+      margin:0;
+      color:var(--green-900);
+      font-size:22px;
+    }
+    .sub{
+      color:var(--muted);
+      font-size:14px;
+      margin-top:6px;
+    }
+
+    .policy-section{
+      background: var(--card-bg);
+      border-radius:10px;
+      padding:18px;
+      margin-bottom:16px;
+      box-shadow: 0 6px 18px rgba(10,10,10,0.04);
+    }
+
+    .policy-section h3{
+      margin:0 0 10px 0;
+      color:var(--green-700);
+      font-size:18px;
+    }
+    .policy-section p{ margin:0 0 10px 0; color:#333; line-height:1.6; }
+
+    .policy-list{ margin:0; padding-left:18px; color:#333; }
+    .policy-list li{ margin-bottom:8px; }
+
+    .small { font-size:13px; color:var(--muted); }
+
+    .actions{
+      display:flex;
+      gap:10px;
+      margin-top:8px;
+    }
+
+    .btn{
+      background:var(--green-700);
+      color:#fff;
+      border:none;
+      padding:10px 14px;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+      text-decoration:none;
+      display:inline-block;
+    }
+    .btn.secondary{
+      background:transparent;
+      color:var(--green-700);
+      border:1px solid rgba(46,125,50,0.12);
+    }
+
+    footer{
+      margin-top:12px;
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    /* responsive */
+    @media (max-width:900px){
+      .container{ grid-template-columns: 1fr; padding:0; }
+      .sidebar{ flex-direction:row; gap:12px; align-items:center; padding:16px; }
+      .nav{ display:flex; gap:8px; flex-wrap:wrap; }
+      .nav a{ padding:8px 10px; font-size:13px; }
+      .content{ padding:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <aside class="sidebar" aria-label="Policies navigation">
+      <div class="brand">
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Pet's Zoo logo">
+        <div>
+          <h1>Pet's Zoo</h1>
+          <p>Safe. Caring. Reliable.</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="policy links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms & Conditions</a>
+        <a href="#shipping">Shipping Policy</a>
+        <a href="#returns">Returns & Refunds</a>
+        <a href="#payment">Payment Policy</a>
+        <a href="#cookies">Cookies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="contact-card" aria-hidden="false">
+        <div style="font-weight:700; margin-bottom:6px;">Support</div>
+        <div class="small">Email: <a href="mailto:support@petszoo.example" style="color:#eafff0">support@petszoo.example</a></div>
+        <div class="small">Phone: <a href="tel:+911234567890" style="color:#eafff0">+91 12345 67890</a></div>
+        <div style="margin-top:8px; font-size:12px; opacity:0.95;">Open Mon–Sat • 9am–6pm IST</div>
+      </div>
+    </aside>
+
+    <section class="content">
+      <header>
+        <div>
+          <h2>Policies — Pet's Zoo</h2>
+          <div class="sub">Clear, friendly, and customer-first policies for shopping with Pet's Zoo.</div>
+        </div>
+      </header>
+
+      <!-- Privacy -->
+      <article id="privacy" class="policy-section" role="article" aria-labelledby="privacyHeading">
+        <h3 id="privacyHeading">Privacy Policy</h3>
+        <p>At Pet's Zoo, protecting your privacy is important. We collect only the information necessary to process orders, provide customer service, and improve our website. This includes name, contact, address, order history, and payment details stored securely via our payment provider.</p>
+        <p class="small"><strong>How we use your info:</strong> Order processing, shipping, account management, promotional communications (with opt-out), and legal compliance.</p>
+        <p class="small"><strong>Data retention:</strong> We retain order and account data for as long as needed to fulfill legal and tax obligations and to provide customer service. You can request data access or deletion by contacting support.</p>
+      </article>
+
+      <!-- Terms -->
+      <article id="terms" class="policy-section" role="article" aria-labelledby="termsHeading">
+        <h3 id="termsHeading">Terms & Conditions</h3>
+        <p>By using Pet's Zoo ("we", "us"), you agree to our terms. Please read them carefully before placing an order. Orders are subject to product availability and acceptance of payment. We reserve the right to cancel orders due to stock errors, pricing errors, or suspected fraud.</p>
+        <ul class="policy-list">
+          <li>All products are for domestic use only unless otherwise stated.</li>
+          <li>Prices and offers can change without prior notice; confirmed orders lock the price at time of purchase.</li>
+          <li>Accounts are for personal use; don't share passwords or account credentials.</li>
+        </ul>
+      </article>
+
+      <!-- Shipping -->
+      <article id="shipping" class="policy-section" role="article" aria-labelledby="shippingHeading">
+        <h3 id="shippingHeading">Shipping Policy</h3>
+        <p>We ship across covered regions with trusted courier partners. Shipping time and cost depend on your location, selected shipping method, and product availability.</p>
+        <ul class="policy-list">
+          <li><strong>Processing time:</strong> Orders typically process within 1–2 business days.</li>
+          <li><strong>Delivery time:</strong> Standard delivery 2–7 business days (may vary by PIN code).</li>
+          <li><strong>Tracking:</strong> Once shipped, a tracking number will be emailed to you.</li>
+          <li>If a product is delayed due to courier issues, we will update you and provide options.</li>
+        </ul>
+      </article>
+
+      <!-- Returns -->
+      <article id="returns" class="policy-section" role="article" aria-labelledby="returnsHeading">
+        <h3 id="returnsHeading">Returns & Refunds</h3>
+        <p>We aim for 100% satisfaction. If you're unhappy with your purchase, please contact us within the specified return window.</p>
+        <ul class="policy-list">
+          <li><strong>Return window:</strong> Most non-perishable items can be returned within 7 days from delivery. Perishable or live items are non-returnable unless damaged on arrival.</li>
+          <li><strong>Condition:</strong> Items should be unused, with original packaging and tags (where applicable).</li>
+          <li><strong>Refunds:</strong> Refunds are processed after we receive and inspect the returned item. Refund timelines depend on your bank/payment method.</li>
+          <li><strong>Damaged items:</strong> If an item arrives damaged, take photos and contact support immediately for a resolution.</li>
+        </ul>
+      </article>
+
+      <!-- Payment -->
+      <article id="payment" class="policy-section" role="article" aria-labelledby="paymentHeading">
+        <h3 id="paymentHeading">Payment Policy</h3>
+        <p>We accept major payment methods (card, UPI, netbanking, and cash-on-delivery where available). Payments are processed through secure gateways—Pet's Zoo never stores raw card details on our servers.</p>
+        <p class="small">If a payment fails, please retry or contact your bank. For canceled orders, refunds are made to the original payment method.</p>
+      </article>
+
+      <!-- Cookies -->
+      <article id="cookies" class="policy-section" role="article" aria-labelledby="cookiesHeading">
+        <h3 id="cookiesHeading">Cookies & Tracking</h3>
+        <p>We use cookies and similar technologies to provide site functionality, analytics, and personalized recommendations. Cookies help us remember preferences and improve your shopping experience.</p>
+        <p class="small">You can manage or disable cookies in your browser settings; however, disabling some cookies may limit site functionality.</p>
+      </article>
+
+      <!-- Contact -->
+      <article id="contact" class="policy-section" role="article" aria-labelledby="contactHeading">
+        <h3 id="contactHeading">Contact & Dispute Resolution</h3>
+        <p>If you have questions, requests, or complaints regarding our policies, please contact us:</p>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
+          <div>
+            <div style="font-weight:700">Support Email</div>
+            <div class="small"><a href="mailto:support@petszoo.example">support@petszoo.example</a></div>
+          </div>
+          <div>
+            <div style="font-weight:700">Phone</div>
+            <div class="small"><a href="tel:+911234567890">+91 12345 67890</a></div>
+          </div>
+          <div>
+            <div style="font-weight:700">Address</div>
+            <div class="small">Pet's Zoo, Shop No. 14, Market Road, Kochi, Kerala</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <a class="btn" href="mailto:support@petszoo.example">Email Support</a>
+          <a class="btn secondary" href="index.php">Back to Home</a>
+        </div>
+      </article>
+
+      <footer>
+        <div>Last updated: <strong>September 21, 2025</strong></div>
+        <div class="small" style="margin-top:6px;">These policies apply to purchases from Pet's Zoo (online). For any special terms (bulk or wholesale), separate agreements may apply.</div>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>
